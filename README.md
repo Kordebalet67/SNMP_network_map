@@ -1,2 +1,6 @@
 # SNMP_network_map
-Server app which collect snmp packets from all devices in local network and draw a map with correct positions and connections of devices
+
+# Content
+- Configuring SNMP on network devices
+- Installation and configuring SNMP on user's devices (Windows, Linux)
+- Server application
