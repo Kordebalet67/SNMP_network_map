@@ -43,4 +43,10 @@ Install-WindowsFeature SNMP-Service,SNMP-WMI-Provider -IncludeManagementTools
 
 <img width="600" height="482" alt="изображение" src="https://github.com/user-attachments/assets/6131319c-9365-494f-8888-bae5c785b61c" />
 
+# Server application design render
+<img width="1615" height="915" alt="изображение" src="https://github.com/user-attachments/assets/b7ed1c83-0790-4cd9-baa4-974d23b6eece" />
+
+# Device card render
+<img width="255" height="698" alt="изображение" src="https://github.com/user-attachments/assets/3850993d-0af2-4d12-a2aa-99e582260fa1" />
+
 
